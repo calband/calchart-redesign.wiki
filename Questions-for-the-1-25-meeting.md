@@ -10,6 +10,8 @@ Does our software scale for editing 200+ marchers; can we improve our tools?
 
 Discuss the different types of users that will use this site. How do we design for these users? Ex. STUNT, TAs, bandsmen; laptop or mobile. 
 
+How can we keep our code maintainable and readable for future contributors? Are our tests and linting enough? 
+
 ## Questions for STUNT
 
 When designing stuntsheets with 200+ people, what are the biggest pain points (and how can we improve) when:
